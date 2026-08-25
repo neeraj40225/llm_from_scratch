@@ -37,7 +37,7 @@ Two runs at the same **dropout = 0.1**, differing only in model size and iterati
 **Takeaway:** at a fixed dropout and a comparable budget, the bigger model wins on every
 metric — more capacity pays off once the corpus is this small and clean.
 
-![Loss curve comparison](comparison_d01.png)
+![Loss curve comparison](combined_d01.png)
 
 ## Project Structure
 
