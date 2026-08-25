@@ -1,0 +1,53 @@
+checkpoint: checkpoint_big_d01.pt
+  config: layers=8 embd=64 ctx=128 dropout=0.1 | iter=2999 best_val=1.7906
+========================================================================
+--- prompt: 'ROMEO:' | temp=0.8 top_k=40 ---
+ROMEO:
+My so man this from a that speak this suades.
+
+MENENIUS:
+You are her more as your sinesss at her poite.
+
+ANIUS:
+Perporse, the have your crime your signe,
+Now sants acction worths on suck of and cites a do,
+Sot carl'd the great the with not losting;
+And shall thou reyar these not the with where.
+
+Secannd Comben:
+These have pricess the be adcorys bine ob!
+
+DUKE VINCENTIO:
+A with no the foor queeen.
+
+
+DUCHESS OF OF YORK:
+You brow yout bard,
+A would oursings a diverd to the elve a sure the perce.
+C
+========================================================================
+--- prompt: 'JULIET:' | temp=0.8 top_k=40 ---
+JULIET:
+Why you see this of this a this shall me diend neemidet.
+
+CLAUDE:
+I will the quiten.
+
+JOHN BY BOLINGBROKE:
+Why, by have let my fould; and But on the forts,
+He man, sing gatine should deater of the
+bots that ear; to shopin from with herefore will dreash.
+
+BRUCIO:
+But now does make this strart.
+
+BUTORES:
+Make the least lange, there lord, 'tis consing.
+
+ULIO:
+The you sir, come man thy honour of your unglarred.
+
+ROMEO:
+That striate his time these? My thou some the sore,
+Whese did slange that then t
+========================================================================

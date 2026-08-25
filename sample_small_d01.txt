@@ -1,0 +1,38 @@
+checkpoint: checkpoint_small_d01.pt
+  config: layers=4 embd=64 ctx=96 dropout=0.1 | iter=2499 best_val=1.9525
+========================================================================
+--- prompt: 'ROMEO:' | temp=0.8 top_k=40 ---
+ROMEO:
+And dicon the grovesion, thit leare be of I wor?
+
+MERINNIUS:
+No is afff I ame the sers a in him; is grinkes
+Shable growher brittaiong of this fromer with wif not sland,
+He and arep now trapol of your the bearth.
+
+MENSTER:
+Hord shall prame of for the wee the braces.
+
+SAUCKES:
+We Lest a his the are love way it.
+
+GLIXESTES:
+But the dod her is any, am kidengs for to enjuor,
+Sto's a this my the well ithe lightles,
+I'll thou, as make for do sould of the.
+Whis disht have up that morthterer lises come,
+========================================================================
+--- prompt: 'JULIET:' | temp=0.8 top_k=40 ---
+JULIET:
+Nor meaten shall cond cansced me asternt my that
+Do a froming begaly flore mest fasterul in the corder
+Bre this all otar chalve the the to theee to sopoor
+The cofwalting, whath sord mincew and stare
+the he to he dights he colont. This nothy live
+Bell your with on flith stee earth no wis a nowors
+To a fil dive digh and the off have with pantled;
+Thee murt fath good the pearde on
+We with me of negath mairghtler rawar shalll thim;
+And chir sking to cartive fin, of thour of acch
+Which not on bof st
+========================================================================
